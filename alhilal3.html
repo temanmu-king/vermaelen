@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MAJELIS TAKLIM AL-HILAL</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Amiri:wght@400;700&display=swap');
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .arabic-font {
+            font-family: 'Amiri', serif;
+        }
+        .active-tab {
+            border-bottom: 4px solid #FACC15;
+            color: #FACC15 !important;
+        }
+        .section-fade {
+            display: none;
+        }
+        .section-fade.active {
+            display: block;
+            animation: fadeIn 0.5s ease-in-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Header Section -->
+    <header class="bg-black text-yellow-400 py-12 px-4 shadow-2xl border-b-8 border-yellow-500">
+        <div class="container mx-auto text-center">
+            <h1 class="text-4xl md:text-6xl font-extrabold tracking-tighter mb-2">MAJELIS TAKLIM AL-HILAL</h1>
+            <p class="text-xl md:text-2xl font-light italic">oleh: <span class="font-bold">Ustadz Karim Benzema, S.Teh.</span></p>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="sticky top-0 z-50 bg-black shadow-lg">
+        <div class="container mx-auto">
+            <ul class="flex justify-center space-x-4 md:space-x-8 py-4">
+                <li><a href="javascript:void(0)" onclick="showSection('kajian', this)" class="nav-link text-white hover:text-yellow-400 font-semibold transition-colors active-tab uppercase tracking-widest text-sm md:text-base">Kajian</a></li>
+                <li><a href="javascript:void(0)" onclick="showSection('opini', this)" class="nav-link text-white hover:text-yellow-400 font-semibold transition-colors uppercase tracking-widest text-sm md:text-base">Opini</a></li>
+                <li><a href="javascript:void(0)" onclick="showSection('about', this)" class="nav-link text-white hover:text-yellow-400 font-semibold transition-colors uppercase tracking-widest text-sm md:text-base">About Us</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container mx-auto px-4 py-12 max-w-4xl">
+        
+        <!-- Kajian Section -->
+        <section id="kajian" class="section-fade active">
+            <div class="bg-white rounded-3xl shadow-xl overflow-hidden">
+                <img src="https://images.unsplash.com/photo-1542810634-71277d95dcbb?auto=format&fit=crop&w=1200&q=80" alt="Islamic Study" class="w-full h-80 object-cover">
+                <div class="p-8 md:p-12">
+                    <h2 class="text-3xl font-bold mb-6 text-black border-l-8 border-yellow-400 pl-4">Indahnya Berbuat Baik Kepada Sesama</h2>
+                    <div class="space-y-6 text-lg leading-relaxed text-gray-700">
+                        <p>Islam adalah agama yang menjunjung tinggi nilai-nilai kemanusiaan. Berbuat baik kepada sesama manusia bukan sekadar pilihan, melainkan sebuah kewajiban yang melekat pada setiap individu beriman. Dalam setiap langkah kehidupan kita, menebar manfaat bagi orang lain adalah refleksi sejati dari ketaatan kita kepada Sang Pencipta.</p>
+                        <p>Kebaikan yang kita tanam hari ini, sekecil apapun itu, adalah benih yang akan membuahkan kedamaian di masa depan. Tidak perlu menunggu momen besar untuk berbagi; sebuah senyuman yang tulus, bantuan tenaga kepada tetangga, atau sekadar kata-kata penyemangat bisa menjadi amal jariyah yang luar biasa pahalanya di mata Allah SWT.</p>
+                        <p>Dunia saat ini sangat membutuhkan kasih sayang dan kepedulian. Ketika kita memilih untuk membantu sesama tanpa melihat latar belakang mereka, kita sedang merajut kembali tali persaudaraan kemanusiaan yang mungkin sempat renggang. Ingatlah bahwa sebaik-baik manusia adalah yang paling bermanfaat bagi manusia lainnya.</p>
+                        <p>Allah SWT menjanjikan balasan yang berlipat ganda bagi mereka yang gemar menolong sesama. Sifat kedermawanan dan empati akan melunakkan hati yang keras dan membuka pintu-pintu rezeki yang tak terduga. Mari kita jadikan setiap pertemuan dengan orang lain sebagai kesempatan untuk meninggalkan jejak kebaikan yang abadi.</p>
+                        <p>Sebagai penutup kajian ini, mari kita berkomitmen untuk senantiasa mengedepankan adab dan akhlak mulia dalam berinteraksi. Jangan biarkan ego menghalangi kita untuk berbuat baik. Dengan hati yang bersih dan niat yang tulus karena Allah, mari kita transformasikan dunia ini menjadi tempat yang lebih indah melalui tangan-tangan kebaikan kita semua.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Opini Section -->
+        <section id="opini" class="section-fade">
+            <div class="bg-white rounded-3xl shadow-xl overflow-hidden">
+                <img src="https://images.unsplash.com/photo-1573497019236-17f8177b81e8?auto=format&fit=crop&w=1200&q=80" alt="Gadis Muslimah Berhijab" class="w-full h-80 object-cover">
+                <div class="p-8 md:p-12">
+                    <h2 class="text-3xl font-bold mb-6 text-black border-l-8 border-yellow-400 pl-4">Menyikapi Krisis Akhlak di Era Modern</h2>
+                    <div class="space-y-6 text-lg leading-relaxed text-gray-700">
+                        <p>Dewasa ini, kita seringkali menyaksikan fenomena di mana kecerdasan intelektual tidak dibarengi dengan keluhuran budi pekerti. Banyak manusia yang memiliki gelar pendidikan tinggi, namun kehilangan esensi kemanusiaannya dalam berinteraksi. Menyikapi mereka yang tidak memiliki akhlak adalah tantangan spiritual tersendiri bagi kita semua.</p>
+                        <p>Langkah pertama dalam menghadapi individu tanpa akhlak adalah dengan tetap menjaga kualitas akhlak kita sendiri. Kita tidak boleh ikut-ikutan terperosok ke dalam lubang kebencian atau kata-kata kasar hanya karena orang lain memperlakukan kita dengan buruk. Ingatlah bahwa emas akan tetap menjadi emas meskipun berada di dalam lumpur yang kotor.</p>
+                        <p>Menghadapi ketidaksantunan dengan kelembutan adalah senjata yang paling ampuh. Seringkali, orang yang kurang beradab bertindak demikian karena mereka belum pernah merasakan ketulusan atau kasih sayang yang murni. Dengan menunjukkan ketenangan dan kedewasaan, kita memberikan teladan hidup yang jauh lebih kuat daripada ribuan kata nasehat.</p>
+                        <p>Namun, kita juga harus tegas dalam menetapkan batasan. Menjaga akhlak bukan berarti membiarkan diri kita diinjak-injak atau dizalimi secara terus-menerus. Jika interaksi dengan individu tersebut merusak kedamaian batin atau aqidah kita, maka menjauh dengan cara yang baik (hajran jamilan) adalah langkah bijak yang diajarkan dalam agama.</p>
+                        <p>Pada akhirnya, doa adalah kekuatan terbesar kita. Kita doakan semoga hidayah menyentuh hati mereka yang keras, agar mereka menyadari bahwa keindahan hidup terletak pada keanggunan akhlak. Semoga kita semua senantiasa dilindungi dari sifat-sifat tercela dan dikuatkan untuk selalu menjadi pribadi yang beradab di manapun berada.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Us Section -->
+        <section id="about" class="section-fade">
+            <div class="bg-white rounded-3xl shadow-xl overflow-hidden">
+                <img src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?auto=format&fit=crop&w=1200&q=80" alt="Community and Sports" class="w-full h-80 object-cover">
+                <div class="p-8 md:p-12">
+                    <h2 class="text-3xl font-bold mb-6 text-black border-l-8 border-yellow-400 pl-4">Profil Majelis Taklim Al-Hilal</h2>
+                    <div class="space-y-6 text-lg leading-relaxed text-gray-700">
+                        <p>Majelis Taklim Al-Hilal didirikan oleh Ustadz Karim Benzema, S.Teh., di desa Paris pada tahun 2025. Visi utama kami adalah untuk meningkatkan pemahaman masyarakat terhadap agama Islam secara komprehensif, mendalam, dan kontekstual. Kami percaya bahwa agama harus menjadi lentera yang menerangi setiap aspek kehidupan masyarakat desa Paris dan sekitarnya.</p>
+                        <p>Yang membedakan Majelis Taklim Al-Hilal dengan majelis lainnya adalah pendekatan kami yang holistik. Selain aktif dalam pengajian rutin dan diskusi keagamaan, majelis taklim ini juga bergerak sangat aktif di bidang olahraga, terutama sepak bola. Kami memiliki tim sepak bola komunitas yang menjadi wadah bagi para pemuda untuk menyalurkan energi positif mereka.</p>
+                        <p>Hal ini sengaja dilakukan oleh Ustadz Karim Benzema agar tercipta keseimbangan yang harmonis antara asupan jasmani dan rohani. Kami meyakini filosofi "Mens sana in corpore sano" yang diselaraskan dengan nilai-nilai spiritual; jiwa yang tenang dalam tubuh yang kuat. Dengan cara ini, kami berharap dapat melahirkan generasi yang tidak hanya taat beribadah, tetapi juga sehat dan bersemangat dalam berkontribusi bagi bangsa.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-black text-yellow-400 py-8 mt-12 text-center border-t-4 border-yellow-500">
+        <div class="container mx-auto px-4">
+            <p class="font-bold">&copy; 2025 MAJELIS TAKLIM AL-HILAL - Desa Paris</p>
+            <p class="text-sm mt-2 text-gray-400 italic">"Membangun Ummat yang Sehat Jasmani dan Rohani"</p>
+        </div>
+    </footer>
+
+    <script>
+        function showSection(sectionId, element) {
+            // Hide all sections
+            const sections = document.querySelectorAll('.section-fade');
+            sections.forEach(section => {
+                section.classList.remove('active');
+            });
+
+            // Remove active style from all links
+            const links = document.querySelectorAll('.nav-link');
+            links.forEach(link => {
+                link.classList.remove('active-tab');
+            });
+
+            // Show current section
+            const targetSection = document.getElementById(sectionId);
+            targetSection.classList.add('active');
+
+            // Add active style to current link
+            element.classList.add('active-tab');
+            
+            // Scroll to top of content
+            window.scrollTo({
+                top: document.querySelector('nav').offsetTop,
+                behavior: 'smooth'
+            });
+        }
+    </script>
+</body>
+</html>
